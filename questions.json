@@ -1,0 +1,41 @@
+{
+  "heading": "G10Miscellaneous Tenses(Writing)",
+  "topics": [
+    {
+      "heading": "Miscellaneous Tenses(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence with the word “Metier”, meaning - A person’s trade, profession, or area of expertise; the work one is particularly skilled at.",
+          "text_area": "",
+          "answer": ["For the young architect, designing sustainable housing quickly became his true metier."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence with the word “Laity”, meaning - Ordinary members of a religious community who are not clergy; by extension, non‑specialists in any field.",
+          "text_area": "",
+          "answer": ["The bishop explained the complex doctrine in simple terms so the laity could follow along."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence with the word “Vestry”, meaning - A room in a church where the clergy and choir put on their robes and where sacred items are kept.",
+          "text_area": "",
+          "answer": ["The vestry gathered in the small church room to discuss the upcoming renovation plans."]
+        },
+        {
+          "questionNo": 5,
+          "type": "long",
+          "question": "<b>Transform the following passage into the present/future tense. </b><br>(Note: You have to pick the suitable tense form accordingly)<br><br><b>Passage:</b><br><i>In the early years of this century, Silas Marner worked at his metier in a stone cottage near the village of Raveloe. The questionable sound of his loom had a half-fearful fascination for the Raveloe boys, who would often leave off their nutting to peep in at the window. But sometimes it happened that Marner, pausing to adjust an irregularity in his thread, became aware of the small scoundrels, and would fix on them a gaze that was always enough to make them take to their legs in terror.</i>",
+
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
